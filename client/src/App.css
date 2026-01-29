@@ -1,0 +1,21 @@
+
+
+
+/* profile page */
+
+.sidebar .nav-link {
+    font-weight: 500;
+    color: #333;
+    font-size: 14px;
+}
+
+.tag-lists {
+    margin-top:12px;
+    display: flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.tag-lists .form-check-input{
+    margin-right: 10px;
+}
